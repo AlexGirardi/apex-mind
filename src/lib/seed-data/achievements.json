@@ -1,0 +1,254 @@
+[
+  {
+    "id": "ach-streak-3",
+    "name": "Getting Started",
+    "description": "Maintain a 3-day training streak",
+    "icon": "🔥",
+    "category": "streak",
+    "requirement": { "type": "streak_days", "value": 3 },
+    "xpReward": 50
+  },
+  {
+    "id": "ach-streak-7",
+    "name": "Week Warrior",
+    "description": "Maintain a 7-day training streak",
+    "icon": "🔥",
+    "category": "streak",
+    "requirement": { "type": "streak_days", "value": 7 },
+    "xpReward": 150
+  },
+  {
+    "id": "ach-streak-30",
+    "name": "Monthly Master",
+    "description": "Maintain a 30-day training streak",
+    "icon": "🔥",
+    "category": "streak",
+    "requirement": { "type": "streak_days", "value": 30 },
+    "xpReward": 500
+  },
+  {
+    "id": "ach-streak-100",
+    "name": "Centurion",
+    "description": "Maintain a 100-day training streak",
+    "icon": "💯",
+    "category": "streak",
+    "requirement": { "type": "streak_days", "value": 100 },
+    "xpReward": 2000
+  },
+  {
+    "id": "ach-streak-365",
+    "name": "Year of the Mind",
+    "description": "Maintain a 365-day training streak",
+    "icon": "🏆",
+    "category": "streak",
+    "requirement": { "type": "streak_days", "value": 365 },
+    "xpReward": 10000
+  },
+  {
+    "id": "ach-sessions-10",
+    "name": "First 10",
+    "description": "Complete 10 training sessions",
+    "icon": "📊",
+    "category": "volume",
+    "requirement": { "type": "total_sessions", "value": 10 },
+    "xpReward": 100
+  },
+  {
+    "id": "ach-sessions-50",
+    "name": "Dedicated",
+    "description": "Complete 50 training sessions",
+    "icon": "📊",
+    "category": "volume",
+    "requirement": { "type": "total_sessions", "value": 50 },
+    "xpReward": 300
+  },
+  {
+    "id": "ach-sessions-100",
+    "name": "Committed",
+    "description": "Complete 100 training sessions",
+    "icon": "📊",
+    "category": "volume",
+    "requirement": { "type": "total_sessions", "value": 100 },
+    "xpReward": 500
+  },
+  {
+    "id": "ach-sessions-500",
+    "name": "Relentless",
+    "description": "Complete 500 training sessions",
+    "icon": "💪",
+    "category": "volume",
+    "requirement": { "type": "total_sessions", "value": 500 },
+    "xpReward": 2000
+  },
+  {
+    "id": "ach-sessions-1000",
+    "name": "Unstoppable",
+    "description": "Complete 1000 training sessions",
+    "icon": "⚡",
+    "category": "volume",
+    "requirement": { "type": "total_sessions", "value": 1000 },
+    "xpReward": 5000
+  },
+  {
+    "id": "ach-perfect-quant",
+    "name": "Quant Perfectionist",
+    "description": "Score 100% accuracy in a Quant Arena session",
+    "icon": "🎯",
+    "category": "accuracy",
+    "requirement": { "type": "perfect_score", "value": 1, "moduleType": "quant-arena" },
+    "xpReward": 200
+  },
+  {
+    "id": "ach-perfect-math",
+    "name": "Math Machine",
+    "description": "Score 100% accuracy in a Mental Math session",
+    "icon": "🧮",
+    "category": "accuracy",
+    "requirement": { "type": "perfect_score", "value": 1, "moduleType": "mental-math" },
+    "xpReward": 200
+  },
+  {
+    "id": "ach-perfect-nback",
+    "name": "Neural Perfection",
+    "description": "Score 100% accuracy in a Dual N-Back session",
+    "icon": "🧠",
+    "category": "accuracy",
+    "requirement": { "type": "perfect_score", "value": 1, "moduleType": "dual-n-back" },
+    "xpReward": 300
+  },
+  {
+    "id": "ach-elo-1300",
+    "name": "Rising Star",
+    "description": "Reach 1300 ELO in any module",
+    "icon": "⭐",
+    "category": "accuracy",
+    "requirement": { "type": "elo_reached", "value": 1300 },
+    "xpReward": 200
+  },
+  {
+    "id": "ach-elo-1500",
+    "name": "Expert Rank",
+    "description": "Reach 1500 ELO in any module",
+    "icon": "🌟",
+    "category": "accuracy",
+    "requirement": { "type": "elo_reached", "value": 1500 },
+    "xpReward": 500
+  },
+  {
+    "id": "ach-elo-1800",
+    "name": "Master Rank",
+    "description": "Reach 1800 ELO in any module",
+    "icon": "👑",
+    "category": "accuracy",
+    "requirement": { "type": "elo_reached", "value": 1800 },
+    "xpReward": 1000
+  },
+  {
+    "id": "ach-elo-2000",
+    "name": "Grandmaster",
+    "description": "Reach 2000 ELO in any module",
+    "icon": "🏅",
+    "category": "accuracy",
+    "requirement": { "type": "elo_reached", "value": 2000 },
+    "xpReward": 2000
+  },
+  {
+    "id": "ach-level-10",
+    "name": "Apprentice",
+    "description": "Reach Level 10",
+    "icon": "📈",
+    "category": "volume",
+    "requirement": { "type": "level_reached", "value": 10 },
+    "xpReward": 200
+  },
+  {
+    "id": "ach-level-25",
+    "name": "Analyst",
+    "description": "Reach Level 25",
+    "icon": "📈",
+    "category": "volume",
+    "requirement": { "type": "level_reached", "value": 25 },
+    "xpReward": 500
+  },
+  {
+    "id": "ach-level-50",
+    "name": "Quant Level",
+    "description": "Reach Level 50",
+    "icon": "🎓",
+    "category": "volume",
+    "requirement": { "type": "level_reached", "value": 50 },
+    "xpReward": 1000
+  },
+  {
+    "id": "ach-problems-100",
+    "name": "Century Solver",
+    "description": "Solve 100 problems total",
+    "icon": "✅",
+    "category": "volume",
+    "requirement": { "type": "problems_solved", "value": 100 },
+    "xpReward": 100
+  },
+  {
+    "id": "ach-problems-500",
+    "name": "Problem Crusher",
+    "description": "Solve 500 problems total",
+    "icon": "✅",
+    "category": "volume",
+    "requirement": { "type": "problems_solved", "value": 500 },
+    "xpReward": 500
+  },
+  {
+    "id": "ach-problems-1000",
+    "name": "Kilosolver",
+    "description": "Solve 1000 problems total",
+    "icon": "🔢",
+    "category": "volume",
+    "requirement": { "type": "problems_solved", "value": 1000 },
+    "xpReward": 1000
+  },
+  {
+    "id": "ach-special-first-session",
+    "name": "First Steps",
+    "description": "Complete your very first training session",
+    "icon": "🎉",
+    "category": "special",
+    "requirement": { "type": "total_sessions", "value": 1 },
+    "xpReward": 25
+  },
+  {
+    "id": "ach-special-all-modules",
+    "name": "Renaissance Mind",
+    "description": "Complete at least one session in every module",
+    "icon": "🌐",
+    "category": "special",
+    "requirement": { "type": "total_sessions", "value": 3 },
+    "xpReward": 100
+  },
+  {
+    "id": "ach-speed-sub10",
+    "name": "Speed Demon",
+    "description": "Solve a mental math problem in under 2 seconds",
+    "icon": "⚡",
+    "category": "speed",
+    "requirement": { "type": "problems_solved", "value": 1 },
+    "xpReward": 100
+  },
+  {
+    "id": "ach-speed-streak-10",
+    "name": "On Fire",
+    "description": "Get 10 correct answers in a row within a single session",
+    "icon": "🔥",
+    "category": "speed",
+    "requirement": { "type": "problems_solved", "value": 10 },
+    "xpReward": 150
+  },
+  {
+    "id": "ach-speed-streak-20",
+    "name": "Untouchable",
+    "description": "Get 20 correct answers in a row within a single session",
+    "icon": "💎",
+    "category": "speed",
+    "requirement": { "type": "problems_solved", "value": 20 },
+    "xpReward": 300
+  }
+]
